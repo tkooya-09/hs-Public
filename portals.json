@@ -1,0 +1,691 @@
+{
+  "version": "2.0",
+  "updated": "2026. 7. 15.",
+  "cats": [
+    "화성시",
+    "통합",
+    "공모·창업",
+    "교통",
+    "공간·부동산",
+    "인구·행정",
+    "환경·기상",
+    "경제·산업",
+    "재정·금융",
+    "농림·해양",
+    "보건·복지",
+    "교육",
+    "고용·노동",
+    "문화·관광",
+    "안전·재난",
+    "법령·정치",
+    "AI·연구"
+  ],
+  "portals": [
+    {
+      "id": "hsdata",
+      "name": "화성 데이터로",
+      "url": "https://data.hscity.go.kr",
+      "cat": "화성시",
+      "desc": "화성특례시 공식 데이터 포털. 인구·도로·예산 등 시 데이터와 함께 통계연보·사회조사 보고서(데이터도서관)를 제공. 화성시 분석의 출발점.",
+      "tags": [
+        "file",
+        "api"
+      ]
+    },
+    {
+      "id": "hsdatago",
+      "name": "공공데이터포털 속 화성시 데이터",
+      "url": "https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%ED%99%94%EC%84%B1%EC%8B%9C",
+      "cat": "화성시",
+      "desc": "범정부 포털에 등록된 화성시 제공 데이터 모음(인구, 제조업, 공동주택, 공간정보 등). 파일은 즉시 내려받고 오픈 API는 활용신청.",
+      "tags": [
+        "api",
+        "file"
+      ]
+    },
+    {
+      "id": "gghs",
+      "name": "경기데이터드림 — 화성시 자료",
+      "url": "https://data.gg.go.kr",
+      "cat": "화성시",
+      "desc": "경기도 포털에서 제공기관을 화성시로 걸러 검색. 도 차원 가공 데이터(카드소비·유동인구 등)와 함께 확인 가능.",
+      "tags": [
+        "api",
+        "file"
+      ]
+    },
+    {
+      "id": "hsuco",
+      "name": "화성도시공사 공공데이터 개방",
+      "url": "https://www.hsuco.or.kr/www/M050000/M050500/M050502.jsp",
+      "cat": "화성시",
+      "desc": "화성도시공사가 공표하는 공공데이터 제공목록. 목록에 없는 데이터는 별도 제공 신청 가능.",
+      "tags": [
+        "file",
+        "apply"
+      ]
+    },
+    {
+      "id": "datago",
+      "name": "공공데이터포털",
+      "url": "https://www.data.go.kr",
+      "cat": "통합",
+      "desc": "행정안전부 운영 범정부 통합 창구. 중앙부처·지자체·공공기관의 파일데이터와 오픈 API가 모두 등록되는 최우선 검색지.",
+      "tags": [
+        "api",
+        "file"
+      ],
+      "hub": true,
+      "searchTpl": "https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword={q}"
+    },
+    {
+      "id": "bigmap",
+      "name": "통합데이터지도",
+      "url": "https://www.bigdata-map.kr",
+      "cat": "통합",
+      "desc": "과기정통부·NIA 운영. 공공데이터에 더해 분야별 빅데이터 플랫폼의 민간 데이터(통신·소비·유동인구 등)까지 연계 검색.",
+      "tags": [
+        "api",
+        "file"
+      ],
+      "hub": true
+    },
+    {
+      "id": "ggdream",
+      "name": "경기데이터드림",
+      "url": "https://data.gg.go.kr",
+      "cat": "통합",
+      "desc": "경기도·31개 시군 특화 개방 포털. 도내 시군 단위의 세분화된 데이터는 범정부 포털보다 충실한 경우가 많음.",
+      "tags": [
+        "api",
+        "file"
+      ],
+      "hub": true
+    },
+    {
+      "id": "seoul",
+      "name": "서울 열린데이터광장",
+      "url": "https://data.seoul.go.kr",
+      "cat": "통합",
+      "desc": "서울시 개방 포털. 생활인구·대중교통 등 도시데이터의 표준 사례로, 타 지역 분석의 비교군으로도 유용.",
+      "tags": [
+        "api",
+        "file"
+      ]
+    },
+    {
+      "id": "opengo",
+      "name": "정보공개포털",
+      "url": "https://www.open.go.kr",
+      "cat": "통합",
+      "desc": "개방된 데이터셋이 없을 때 최후 수단. 행정기관에 정보공개를 직접 청구.",
+      "tags": [
+        "apply"
+      ]
+    },
+    {
+      "id": "utic",
+      "name": "도시교통정보센터(UTIC)",
+      "url": "https://www.utic.go.kr",
+      "cat": "교통",
+      "desc": "경찰청 운영. 실시간 소통·돌발·신호·CCTV 등 교통정보. 개방데이터 신청서 제출 후 승인받아 이용(효력 1년, 자동연장).",
+      "tags": [
+        "api",
+        "apply"
+      ]
+    },
+    {
+      "id": "ktdb",
+      "name": "국가교통DB(KTDB)",
+      "url": "https://www.ktdb.go.kr",
+      "cat": "교통",
+      "desc": "전국 여객·화물 통행량(O/D), 교통량, 교통 네트워크 자료. 교통수요 분석의 표준 원천.",
+      "tags": [
+        "file",
+        "apply"
+      ]
+    },
+    {
+      "id": "taas",
+      "name": "교통사고분석시스템(TAAS)",
+      "url": "https://taas.koroad.or.kr",
+      "cat": "교통",
+      "desc": "도로교통공단 운영. 교통사고 통계·지리정보 기반 사고 다발지역 조회.",
+      "tags": [
+        "file"
+      ]
+    },
+    {
+      "id": "topis",
+      "name": "서울 교통정보 시스템(TOPIS)",
+      "url": "https://topis.seoul.go.kr",
+      "cat": "교통",
+      "desc": "서울시 버스·지하철·소통 통계. 대중교통 분석 예제가 풍부.",
+      "tags": [
+        "file"
+      ]
+    },
+    {
+      "id": "vworld",
+      "name": "브이월드(V-World)",
+      "url": "https://www.vworld.kr",
+      "cat": "공간·부동산",
+      "desc": "국토부 공간정보 오픈 플랫폼. 지도·항공사진·3차원 지도와 주소·좌표 변환 오픈 API 제공.",
+      "tags": [
+        "api",
+        "map"
+      ]
+    },
+    {
+      "id": "nsdi",
+      "name": "국가공간정보포털",
+      "url": "http://www.nsdi.go.kr",
+      "cat": "공간·부동산",
+      "desc": "국토부 공간정보 통합 창구. 연속지적도·용도지역 등 공간(GIS) 데이터 원천.",
+      "tags": [
+        "file",
+        "map"
+      ]
+    },
+    {
+      "id": "rtmolit",
+      "name": "실거래가 공개시스템",
+      "url": "https://rt.molit.go.kr",
+      "cat": "공간·부동산",
+      "desc": "국토부 부동산 실거래가(아파트·연립·토지 등). 오픈 API는 공공데이터포털에서 활용신청.",
+      "tags": [
+        "file",
+        "api"
+      ]
+    },
+    {
+      "id": "statmolit",
+      "name": "국토교통 통계누리",
+      "url": "https://stat.molit.go.kr",
+      "cat": "공간·부동산",
+      "desc": "주택·건설·교통 등 국토교통부 소관 통계 모음.",
+      "tags": [
+        "file"
+      ]
+    },
+    {
+      "id": "juso",
+      "name": "주소기반산업지원서비스",
+      "url": "https://business.juso.go.kr",
+      "cat": "공간·부동산",
+      "desc": "행안부 도로명주소 개발자 창구. 주소 검색·좌표 변환 오픈 API로 주소 정제(지오코딩)의 표준 도구.",
+      "tags": [
+        "api"
+      ]
+    },
+    {
+      "id": "eais",
+      "name": "건축데이터 민간개방(건축HUB)",
+      "url": "https://open.eais.go.kr",
+      "cat": "공간·부동산",
+      "desc": "세움터 기반 건축물대장 등 건축행정 데이터 개방. 건물 단위 분석의 원천.",
+      "tags": [
+        "file",
+        "api"
+      ]
+    },
+    {
+      "id": "kosis",
+      "name": "국가통계포털(KOSIS)",
+      "url": "https://kosis.kr",
+      "cat": "인구·행정",
+      "desc": "통계청 운영. 인구·경제·사회 등 국가승인통계의 총본산. 통계표를 그대로 내려받아 분석에 사용.",
+      "tags": [
+        "file",
+        "api"
+      ],
+      "searchTpl": "https://kosis.kr/search/search.do?query={q}"
+    },
+    {
+      "id": "jumin",
+      "name": "주민등록 인구통계",
+      "url": "https://jumin.mois.go.kr",
+      "cat": "인구·행정",
+      "desc": "행안부 운영. 읍면동 단위 주민등록 인구·세대·연령 자료를 월 단위로 제공.",
+      "tags": [
+        "file"
+      ]
+    },
+    {
+      "id": "sgis",
+      "name": "통계지리정보서비스(SGIS)",
+      "url": "https://sgis.kostat.go.kr",
+      "cat": "인구·행정",
+      "desc": "통계청의 지도 기반 통계 서비스. 격자·집계구 단위 인구와 지도 시각화 오픈 API 제공.",
+      "tags": [
+        "api",
+        "map"
+      ]
+    },
+    {
+      "id": "localdata",
+      "name": "지방행정 인허가데이터(LOCALDATA)",
+      "url": "https://www.localdata.go.kr",
+      "cat": "인구·행정",
+      "desc": "전국 지자체의 인허가 자료(음식점·병원·학원 등 190여 업종) 개방. 상권·시설 분석의 필수 원천.",
+      "tags": [
+        "file",
+        "api"
+      ]
+    },
+    {
+      "id": "kma",
+      "name": "기상자료개방포털",
+      "url": "https://data.kma.go.kr",
+      "cat": "환경·기상",
+      "desc": "기상청 관측·예보·기후 자료 개방. 지점별 기온·강수 등 시계열 분석의 표준 원천.",
+      "tags": [
+        "file",
+        "api"
+      ]
+    },
+    {
+      "id": "airkorea",
+      "name": "에어코리아",
+      "url": "https://www.airkorea.or.kr",
+      "cat": "환경·기상",
+      "desc": "한국환경공단 운영. 전국 측정소의 미세먼지 등 대기질 실시간·확정 자료.",
+      "tags": [
+        "file",
+        "api"
+      ]
+    },
+    {
+      "id": "water",
+      "name": "물환경정보시스템",
+      "url": "https://water.nier.go.kr",
+      "cat": "환경·기상",
+      "desc": "국립환경과학원 운영. 하천·호소 수질 측정 자료.",
+      "tags": [
+        "file"
+      ]
+    },
+    {
+      "id": "sbiz",
+      "name": "소상공인 상가(상권)정보",
+      "url": "https://www.data.go.kr/data/15083033/fileData.do",
+      "cat": "경제·산업",
+      "desc": "전국 상가·업소 위치와 업종 데이터. 공공데이터포털에서 분기별 파일로 제공되며 상권 분석의 대표 데이터.",
+      "tags": [
+        "file"
+      ]
+    },
+    {
+      "id": "kdx",
+      "name": "한국데이터거래소(KDX)",
+      "url": "https://kdx.kr",
+      "cat": "경제·산업",
+      "desc": "민간 데이터 거래 플랫폼. 카드소비·유통 등 기업 데이터의 무료 샘플도 공개.",
+      "tags": [
+        "file"
+      ]
+    },
+    {
+      "id": "enara",
+      "name": "e-나라지표",
+      "url": "https://www.index.go.kr",
+      "cat": "경제·산업",
+      "desc": "국정 주요 지표를 시계열로 제공. 보고서에 인용할 국가 지표 확인용.",
+      "tags": [
+        "file"
+      ]
+    },
+    {
+      "id": "kipris",
+      "name": "특허정보검색서비스(KIPRIS)",
+      "url": "https://www.kipris.or.kr",
+      "cat": "경제·산업",
+      "desc": "특허청 특허·상표·디자인 통합 검색. 기술 동향 분석과 아이디어 중복 확인에 활용.",
+      "tags": [
+        "api"
+      ]
+    },
+    {
+      "id": "tradedata",
+      "name": "관세청 수출입 무역통계",
+      "url": "https://tradedata.go.kr",
+      "cat": "경제·산업",
+      "desc": "품목·국가·지역별 수출입 통계. 지역 산업·무역 구조 분석의 원천.",
+      "tags": [
+        "file"
+      ]
+    },
+    {
+      "id": "kepco",
+      "name": "한전 전력데이터 개방포털",
+      "url": "https://bigdata.kepco.co.kr",
+      "cat": "경제·산업",
+      "desc": "한국전력의 전력 사용량 데이터 개방. 지역·용도별 전력 소비로 산업·생활 활동을 읽는 대체 지표.",
+      "tags": [
+        "file",
+        "api"
+      ]
+    },
+    {
+      "id": "dart",
+      "name": "전자공시시스템(DART)",
+      "url": "https://dart.fss.or.kr",
+      "cat": "재정·금융",
+      "desc": "금융감독원 기업 공시. 사업보고서·재무제표를 오픈 API(Open DART)로도 수집 가능.",
+      "tags": [
+        "api",
+        "file"
+      ]
+    },
+    {
+      "id": "ecos",
+      "name": "한국은행 경제통계시스템(ECOS)",
+      "url": "https://ecos.bok.or.kr",
+      "cat": "재정·금융",
+      "desc": "금리·물가·환율·국민계정 등 거시경제 시계열 통계. 오픈 API 제공.",
+      "tags": [
+        "api",
+        "file"
+      ]
+    },
+    {
+      "id": "krx",
+      "name": "KRX 정보데이터시스템",
+      "url": "http://data.krx.co.kr",
+      "cat": "재정·금융",
+      "desc": "한국거래소의 주식·채권·파생 시장 통계 조회·내려받기.",
+      "tags": [
+        "file"
+      ]
+    },
+    {
+      "id": "tasis",
+      "name": "국세통계포털(TASIS)",
+      "url": "https://tasis.nts.go.kr",
+      "cat": "재정·금융",
+      "desc": "국세청 세목별 통계. 지역·업종 단위 소득·사업 분석에 활용.",
+      "tags": [
+        "file"
+      ]
+    },
+    {
+      "id": "openfiscal",
+      "name": "열린재정",
+      "url": "https://www.openfiscaldata.go.kr",
+      "cat": "재정·금융",
+      "desc": "기획재정부 국가 재정(세입·세출·기금) 데이터 개방.",
+      "tags": [
+        "file",
+        "api"
+      ]
+    },
+    {
+      "id": "lofin",
+      "name": "지방재정365",
+      "url": "https://lofin.mois.go.kr",
+      "cat": "재정·금융",
+      "desc": "행안부 지방재정 통합공개. 지자체별 예산·결산·채무를 비교 분석.",
+      "tags": [
+        "file"
+      ]
+    },
+    {
+      "id": "mafra",
+      "name": "농림축산식품 공공데이터포털",
+      "url": "https://data.mafra.go.kr",
+      "cat": "농림·해양",
+      "desc": "농식품 분야 전문 개방 포털. 농산물 가격·인증·농가 등 데이터와 오픈 API.",
+      "tags": [
+        "api",
+        "file"
+      ]
+    },
+    {
+      "id": "kamis",
+      "name": "농산물 유통정보(KAMIS)",
+      "url": "https://www.kamis.or.kr",
+      "cat": "농림·해양",
+      "desc": "한국농수산식품유통공사 운영. 농축수산물 도소매 가격 시계열과 오픈 API.",
+      "tags": [
+        "api",
+        "file"
+      ]
+    },
+    {
+      "id": "khoa",
+      "name": "국립해양조사원(바다누리)",
+      "url": "https://www.khoa.go.kr",
+      "cat": "농림·해양",
+      "desc": "조석·해수온·해류 등 해양 관측 데이터와 오픈 API.",
+      "tags": [
+        "api"
+      ]
+    },
+    {
+      "id": "hira",
+      "name": "보건의료빅데이터 개방시스템",
+      "url": "https://opendata.hira.or.kr",
+      "cat": "보건·복지",
+      "desc": "건강보험심사평가원 운영. 병원·진료·질병 통계와 공공데이터 개방.",
+      "tags": [
+        "file",
+        "api"
+      ]
+    },
+    {
+      "id": "nhiss",
+      "name": "국민건강보험 자료공유서비스",
+      "url": "https://nhiss.nhis.or.kr",
+      "cat": "보건·복지",
+      "desc": "건보공단 표본 연구 데이터. 학술 연구용은 이용 신청·심의 절차 필요.",
+      "tags": [
+        "apply"
+      ]
+    },
+    {
+      "id": "neis",
+      "name": "나이스 교육정보 개방포털",
+      "url": "https://open.neis.go.kr",
+      "cat": "교육",
+      "desc": "학교 기본정보·학사일정·급식식단 등 오픈 API. 인증키 즉시 발급으로 실습용으로도 인기.",
+      "tags": [
+        "api"
+      ]
+    },
+    {
+      "id": "schoolinfo",
+      "name": "학교알리미",
+      "url": "https://www.schoolinfo.go.kr",
+      "cat": "교육",
+      "desc": "초·중·고 공시정보(학생 수·시설·급식 등) 공개 및 데이터 내려받기.",
+      "tags": [
+        "file"
+      ]
+    },
+    {
+      "id": "kess",
+      "name": "교육통계서비스(KESS)",
+      "url": "https://kess.kedi.re.kr",
+      "cat": "교육",
+      "desc": "한국교육개발원의 교육 통계(취학률·교원·대학 등).",
+      "tags": [
+        "file"
+      ]
+    },
+    {
+      "id": "laborstat",
+      "name": "고용노동통계",
+      "url": "http://laborstat.moel.go.kr",
+      "cat": "고용·노동",
+      "desc": "고용노동부 소관 고용·임금·근로시간 통계.",
+      "tags": [
+        "file"
+      ]
+    },
+    {
+      "id": "work24",
+      "name": "고용24",
+      "url": "https://www.work24.go.kr",
+      "cat": "고용·노동",
+      "desc": "채용공고·직업훈련 등 고용 서비스 통합 창구. 관련 오픈 API는 공공데이터포털과 연계 제공.",
+      "tags": [
+        "api"
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "문화 빅데이터 플랫폼",
+      "url": "https://www.bigdata-culture.kr",
+      "cat": "문화·관광",
+      "desc": "문체부 계열 문화·여가 데이터 플랫폼. 공연·전시·도서관 등.",
+      "tags": [
+        "file",
+        "api"
+      ]
+    },
+    {
+      "id": "tourlab",
+      "name": "한국관광 데이터랩",
+      "url": "https://datalab.visitkorea.or.kr",
+      "cat": "문화·관광",
+      "desc": "한국관광공사 운영. 이동통신·카드 기반 방문자·소비 데이터를 지역 단위로 제공.",
+      "tags": [
+        "file",
+        "apply"
+      ]
+    },
+    {
+      "id": "safetydata",
+      "name": "재난안전데이터 공유플랫폼",
+      "url": "https://www.safetydata.go.kr",
+      "cat": "안전·재난",
+      "desc": "행안부 운영. 재난·안전 분야 데이터 통합 개방(사고·기상특보·대피소 등).",
+      "tags": [
+        "file",
+        "api"
+      ]
+    },
+    {
+      "id": "safemap",
+      "name": "생활안전지도",
+      "url": "https://www.safemap.go.kr",
+      "cat": "안전·재난",
+      "desc": "치안·교통·재난 등 안전정보를 지도로 제공. 공간 분석 주제 발굴에 유용.",
+      "tags": [
+        "map"
+      ]
+    },
+    {
+      "id": "law",
+      "name": "국가법령정보센터",
+      "url": "https://www.law.go.kr",
+      "cat": "법령·정치",
+      "desc": "법령·판례·자치법규 통합 검색. 오픈 API로 법령 본문 수집 가능.",
+      "tags": [
+        "api"
+      ]
+    },
+    {
+      "id": "assembly",
+      "name": "열린국회정보",
+      "url": "https://open.assembly.go.kr",
+      "cat": "법령·정치",
+      "desc": "국회 의안·의원·회의록 데이터 개방(오픈 API).",
+      "tags": [
+        "api"
+      ]
+    },
+    {
+      "id": "nec",
+      "name": "중앙선관위 선거통계시스템",
+      "url": "http://info.nec.go.kr",
+      "cat": "법령·정치",
+      "desc": "역대 선거의 투표·개표 결과 상세 통계.",
+      "tags": [
+        "file"
+      ]
+    },
+    {
+      "id": "aihub",
+      "name": "AI 허브",
+      "url": "https://www.aihub.or.kr",
+      "cat": "AI·연구",
+      "desc": "NIA 운영 인공지능 학습용 데이터 전문 포털. 한국어 말뭉치·이미지·영상 등 대규모 학습데이터(회원 승인 후 내려받기).",
+      "tags": [
+        "file",
+        "apply"
+      ]
+    },
+    {
+      "id": "mdis",
+      "name": "마이크로데이터 통합서비스(MDIS)",
+      "url": "https://mdis.kostat.go.kr",
+      "cat": "AI·연구",
+      "desc": "통계청 조사 원자료(마이크로데이터) 제공. 표본 단위 심층 분석·논문용.",
+      "tags": [
+        "file",
+        "apply"
+      ]
+    },
+    {
+      "id": "dataon",
+      "name": "국가연구데이터플랫폼(DataON)",
+      "url": "https://dataon.kisti.re.kr",
+      "cat": "AI·연구",
+      "desc": "한국과학기술정보연구원(KISTI) 운영. 국내외 연구데이터 검색·공유.",
+      "tags": [
+        "file"
+      ]
+    },
+    {
+      "id": "gsc",
+      "name": "범정부 공공데이터 활용 창업경진대회",
+      "url": "https://www.data.go.kr/suc/startup.do",
+      "cat": "공모·창업",
+      "desc": "행정안전부 주관 국내 최대 공공데이터 창업 대회. 아이디어 기획·제품(서비스) 개발 부문으로 나뉘며, 기관 예선을 거쳐 매년 9월 통합본선으로 이어짐.",
+      "tags": [
+        "apply"
+      ]
+    },
+    {
+      "id": "gscpre",
+      "name": "공공데이터 경진대회 — 기관별 예선 목록",
+      "url": "https://www.data.go.kr/suc/preliminaryRound.do",
+      "cat": "공모·창업",
+      "desc": "경기도·서울시 등 지자체와 국토부·복지부·농식품부 등 부처가 여는 공공데이터·AI 경진대회 모음. 연중 수시 모집이라 이 화면에서 기간 확인이 필수.",
+      "tags": [
+        "apply"
+      ]
+    },
+    {
+      "id": "kstartup",
+      "name": "K-스타트업(창업지원포털)",
+      "url": "https://www.k-startup.go.kr",
+      "cat": "공모·창업",
+      "desc": "중소벤처기업부 운영. 예비창업패키지 등 정부·지자체 창업지원사업 공고가 모두 모이는 통합 창구. 경진대회 수상 뒤 실제 창업으로 잇는 다음 단계.",
+      "tags": [
+        "apply"
+      ]
+    },
+    {
+      "id": "dvoucher",
+      "name": "데이터바우처 지원사업",
+      "url": "https://datavoucher.or.kr",
+      "cat": "공모·창업",
+      "desc": "한국데이터산업진흥원 운영. 중소기업·예비창업자에게 데이터 구매·가공 비용을 바우처로 지원. 데이터 기반 창업의 대표 지원사업.",
+      "tags": [
+        "apply"
+      ]
+    },
+    {
+      "id": "wevity",
+      "name": "공모전 정보 모음(위비티)",
+      "url": "https://www.wevity.com",
+      "cat": "공모·창업",
+      "desc": "민간 공모전 정보 사이트. 데이터·AI 분야를 포함한 전국 공모전·경진대회 일정을 한곳에서 검색.",
+      "tags": [
+        "file"
+      ]
+    }
+  ]
+}
